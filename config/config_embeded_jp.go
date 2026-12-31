@@ -7,4 +7,5 @@ var (
 	DefaultPreloadLocale = "ja"
 	EnableGlClientDb     = false
 	EnableJpClientDb     = true
+	AssetPlatforms       = []string{"a"}
 )
