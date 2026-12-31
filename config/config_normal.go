@@ -5,4 +5,6 @@ package config
 var (
 	RootPath             = ""
 	DefaultPreloadLocale = ""
+	EnableGlClientDb     = true
+	EnableJpClientDb     = true
 )
